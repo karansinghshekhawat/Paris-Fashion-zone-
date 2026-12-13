@@ -1,0 +1,6 @@
+{
+  "name": "PARIS THE FASHION ZONE",
+  "description": "Premium boys' and men's fashion e-commerce boutique in Shri Madhopur, Sikar, Rajasthan — featuring luxury T-shirts, shirts, denim, hoodies, jackets, and traditional wear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
