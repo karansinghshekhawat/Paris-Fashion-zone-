@@ -10,7 +10,7 @@ import firebaseConfig from './firebase-applet-config.json' with { type: 'json' }
 import {
   DEFAULT_CATEGORIES,
   DEFAULT_STORE_SETTINGS,
-} from './src/data/storeDefaults.ts';
+} from './src/lib/storeDefaults.ts';
 
 dotenv.config();
 

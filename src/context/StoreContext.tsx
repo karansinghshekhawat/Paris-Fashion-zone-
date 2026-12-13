@@ -1,6 +1,6 @@
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
 import { onAuthStateChanged } from 'firebase/auth';
-import { DEFAULT_CATEGORIES, DEFAULT_STORE_SETTINGS } from '../data/storeDefaults.ts';
+import { DEFAULT_CATEGORIES, DEFAULT_STORE_SETTINGS } from '../lib/storeDefaults.ts';
 import { ADMIN_AUTH_EVENT, getAdminSession } from '../lib/adminSession.ts';
 import { auth, authFetch } from '../lib/firebase.ts';
 import { getMobileSession, MOBILE_AUTH_EVENT } from '../lib/mobileAuth.ts';

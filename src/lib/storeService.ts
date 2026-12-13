@@ -16,7 +16,7 @@ import {
 import {
   DEFAULT_CATEGORIES,
   DEFAULT_STORE_SETTINGS,
-} from '../data/storeDefaults.ts';
+} from './storeDefaults.ts';
 import type {
   Address,
   CartItem,
